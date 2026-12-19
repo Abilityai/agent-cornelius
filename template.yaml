@@ -58,8 +58,6 @@ commands:
 
 # MCP servers with descriptions
 mcp_servers:
-  - name: smart-connections
-    description: "Obsidian vault queries and semantic search over knowledge base"
   - name: aistudio
     description: "Google Gemini AI for content generation and synthesis"
   - name: mermaid-diagram
@@ -89,11 +87,6 @@ capabilities:
 # Credential schema - Trinity uses this to inject secrets
 credentials:
   mcp_servers:
-    smart-connections:
-      env_vars:
-        - SMART_VAULT_PATH
-        - MCP_TRANSPORT_TYPE
-        - MCP_LOG_LEVEL
     aistudio:
       env_vars:
         - GEMINI_API_KEY
