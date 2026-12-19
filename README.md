@@ -69,7 +69,7 @@ claude
 ## Architecture
 
 - **Knowledge Base**: Obsidian vault with Smart Connections embeddings
-- **MCP Servers**: smart-connections, files-vectorstore, aistudio, mermaid-diagram
+- **MCP Servers**: aistudio, mermaid-diagram
 - **Sub-Agents**: vault-manager, connection-finder, auto-discovery, insight-extractor, document-insight-extractor, thinking-partner, diagram-generator
 
 ## Version
